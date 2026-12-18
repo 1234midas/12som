@@ -1,0 +1,7 @@
+# The site lives in nitrosend/nitrosend. Netlify builds from that folder and
+# reads the netlify.toml there (headers, redirects, functions bundler).
+[build]
+  base = "nitrosend/nitrosend"
+  command = "node scripts/seo-build.mjs"
+  publish = "public"
+  functions = "netlify/functions"
