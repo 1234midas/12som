@@ -1,0 +1,3 @@
+# Local build output and installed packages: Netlify creates these on every deploy
+.netlify/
+node_modules/
